@@ -1,0 +1,13 @@
+.vendor_count_text {
+    width: fit-content;
+    margin-left: auto;
+    padding-bottom: 1rem;
+}
+
+.vendor_count_text span {
+    font-size: 1.5rem;
+}
+
+.vendor_count_text span.vendor_count_text_total {
+    font-size: 1rem;
+}

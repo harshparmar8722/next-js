@@ -1,0 +1,2153 @@
+@media only screen and (max-width: 1760px) {
+    .project-filter-div {
+        width: 16rem;
+    }
+
+    .project-filter-div:not(:first-child):before {
+        left: -20%;
+    }
+
+    .section-title-before::before {
+        left: 34%;
+    }
+
+    #the-palm-home-section-5 .section-title-before::before {
+        left: 65%;
+    }
+
+    #the-palm-home-section-8 .section-title-before::before {
+        left: 78%;
+    }
+
+    #the-palm-detail-section-3 .link-font-size {
+        width: 50%;
+    }
+}
+
+@media only screen and (max-width: 1680px) {
+    html {
+        font-size: 15px;
+    }
+
+    .sec9-card-container {
+        gap: 1rem;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        padding-top: 23vh;
+    }
+
+    #the-palm-detail-section-2 .section2-text-container .text-container-2 {
+        width: 66%;
+    }
+
+    #the-palm-home-section-6 .section-title-before::before {
+        left: 56%;
+    }
+}
+
+@media only screen and (max-width: 1600px) {
+
+    /* .project-filter-div:not(:first-child):before {
+    left: -13%;
+  } */
+    .project-filter-div:not(:first-child):before {
+        left: -7%;
+    }
+}
+
+@media only screen and (max-width: 1536px) {
+    .project-filter-div:not(:first-child):before {
+        left: -9%;
+    }
+
+    .project-filter-block1 .project-filter-div:not(:first-child):before {
+        left: -14%;
+    }
+
+    /* #the-palm-detail-section-2 .altezza-sec2-wrapper .section2-text-container .text-container-2 {
+    width: 70%;
+  } */
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        left: 9rem;
+        padding-top: unset;
+    }
+
+    #the-palm-home-section-5 .section-title-before::before {
+        left: 68%;
+    }
+
+    #the-palm-home-section-6 .section-title-before::before {
+        left: 58%;
+    }
+
+    #the-palm-home-section-8 .section-title-before::before {
+        left: 81%;
+    }
+}
+
+@media only screen and (max-width: 1450px) {
+    html {
+        font-size: 14px;
+    }
+
+    .project-filter-div {
+        width: 16rem;
+    }
+
+    .section-title-before::before {
+        left: 36%;
+    }
+
+    #the-palm-home-section-6 .section-title-before::before {
+        left: 60%;
+    }
+
+    #the-palm-home-section-5 .section-title-before::before {
+        left: 68%;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        padding-top: 0vh;
+    }
+
+    #the-palm-home-section-8 .section-title-before::before {
+        left: 81%;
+    }
+}
+
+@media only screen and (max-width: 1440px) {
+    .project-filter-div:not(:first-child):before {
+        left: -10%;
+    }
+
+    #the-palm-detail-section-3 .sec3-numbers-section .num-box h2 {
+        font-size: 10rem;
+
+    }
+
+    .section-title h1,
+    .section-title h1 span,
+    .section-title h2,
+    .section-title h2 span {
+        font-size: 3rem;
+
+    }
+
+    .menu-dropdown-web {
+        padding: 1.5rem;
+
+    }
+
+    .dropdown_project_list>div:nth-child(1) {
+        width: 40%;
+    }
+
+    .banner-title h1,
+    .banner-title h1 span,
+    .banner-title h2,
+    .banner-title h2 span {
+        font-size: 4.5rem;
+    }
+
+}
+
+@media only screen and (max-width: 1366px) {
+    html {
+        font-size: 13px;
+    }
+
+    .section-1-image-container {
+        height: 91vh;
+    }
+
+    .project-filter-div:not(:first-child):before {
+        left: -14%;
+    }
+
+    /* .section2-text-container {
+    padding-top: 15vh;
+  } */
+
+    .altezza-main-form .form-box {
+        width: 34rem;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        padding-top: unset
+    }
+}
+
+@media only screen and (max-width: 1280px) {
+    .left-arrow-icon-container {
+        left: 86%;
+        top: 31%;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        /* left: -3rem; */
+    }
+
+    /* .section1-box1 {
+    left: 7.5rem;
+  } */
+    #the-palm-home-section-4 .section-title-before::before {
+        left: 36%;
+    }
+
+    #the-palm-home-section-5 .section-title-before::before {
+        left: 70%;
+    }
+
+    #the-palm-home-section-8 .section-title-before::before {
+        left: 83%;
+    }
+
+    .section-title-large h1,
+    .section-title-large h1 span,
+    .section-title-large h2,
+    .section-title-large h2 span {
+        font-size: 6rem;
+    }
+
+    .section-title-large h1,
+    .section-title-large h1 span,
+    .section-title-large h2,
+    .section-title-large h2 span {
+        font-size: 6rem;
+    }
+
+    #the-palm-detail-section-3 .sec3-numbers-section .num-box h2 {
+        font-size: 7.5rem;
+    }
+
+    .altezza-sec6-grid-container {
+        width: 80%;
+    }
+
+    .progress {
+        width: 20px;
+        height: 20px;
+        position: relative;
+    }
+
+    .dropdown_project_content .dropdown_project_img {
+        width: 20px;
+        flex-basis: 20px;
+    }
+
+    .dropdown_project_info>div:nth-child(2) {
+        width: calc(100% - 20px);
+        flex-basis: calc(100% - 20px);
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+}
+
+@media only screen and (max-width: 1152px) {
+    html {
+        font-size: 12px;
+    }
+
+    .section-1-image-container {
+        height: 92vh;
+    }
+
+    .project-filter-div {
+        width: 13rem;
+    }
+
+    .project-filter-div:not(:first-child):before {
+        left: -18%;
+    }
+
+    .section2-text-container {
+        padding-top: 11vh;
+    }
+
+    .section-title-before::before {
+        left: 40%;
+    }
+
+    #the-palm-home-section-6 .section-title-before::before {
+        left: 68%;
+    }
+
+    .sec7-text-container {
+        width: 75%;
+    }
+
+    .sec7-img-container {
+        width: 37%;
+    }
+
+    #the-palm-home-section-5 .section-title-before::before {
+        left: 76%;
+    }
+
+    #the-palm-home-section-8 .section-title-before::before {
+        left: 92%;
+    }
+
+    .altezza-sec8-accordion .altezza-accordion-img {
+        width: 50%;
+        display: flex;
+    }
+
+    #the-palm-detail-section-2 .section2-text-container .text-container-2 {
+        width: 76%;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        padding-top: 0;
+    }
+
+    .banner-title h1,
+    .banner-title h1 span,
+    .banner-title h2,
+    .banner-title h2 span {
+        font-size: 4rem;
+    }
+
+    .section-content p,
+    .section-content p span {
+        font-size: 1.2rem;
+    }
+
+}
+
+@media only screen and (max-width: 1024px) {
+    html {
+        font-size: 12px;
+    }
+
+    .header-wrapper {
+        padding: 2rem;
+    }
+
+    .header-links-ul ul {
+        gap: 1rem;
+    }
+
+    .project-filter-div {
+        width: 11rem;
+    }
+
+    .project-filter-div:not(:first-child):before {
+        left: -20%;
+    }
+
+    .button-style-secondary {
+        padding: 1rem 5.5rem;
+    }
+
+    .section2-text-container {
+        padding-top: 8vh;
+    }
+
+    #the-palm-home-section-4 .section4-grid-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    #the-palm-home-section-4 .sec4-icon-container {
+        width: 1.25rem;
+    }
+
+    .section-title-before::before {
+        left: 43%;
+    }
+
+    .sec5-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #the-palm-home-section-5 .section-title-before::before {
+        left: 82%;
+        width: 6rem;
+    }
+
+    #the-palm-home-section-6 .section-title-before::before {
+        left: 73%;
+    }
+
+    .sec8-text-container {
+        width: 80%;
+    }
+
+    #the-palm-home-section-8 .section-title-before::before {
+        left: 86%;
+    }
+
+    .footer-hero-img-container {
+        width: 50%;
+    }
+
+    .footer-top-container .list-container {
+        gap: 2rem;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        padding-top: unset;
+    }
+
+    #altezza-page-wrapper-the-palm .section-title-large h1,
+    .section-title-large h1 span,
+    .section-title-large h2,
+    .section-title-large h2 span {
+        font-size: 5rem;
+    }
+
+    .signature-img-container {
+        width: 16.25rem;
+    }
+
+    #the-palm-detail-section-2 .section2-text-container .text-container-1 {
+        align-items: flex-start;
+        right: 0rem;
+    }
+
+    #the-palm-detail-section-2 .section2-text-container .text-container-2 {
+        width: 80%;
+        bottom: 4rem;
+    }
+
+    #the-palm-detail-section-2 .button-container {
+        flex-direction: column;
+    }
+
+    #the-palm-detail-section-2 .section2-text-container {
+        width: 50%;
+    }
+
+    #the-palm-detail-section-2 .section2-image-container {
+        position: relative;
+        width: 50%;
+    }
+
+    .section-title-large h1,
+    .section-title-large h1 span,
+    .section-title-large h2,
+    .section-title-large h2 span {
+        line-height: 5rem;
+    }
+
+    .altezza-sec6-grid-container {
+        width: 90%;
+    }
+
+    .altezza-main-form .form-box {
+        width: 28rem;
+    }
+
+    #the-palm-home-section-4 .desc p {
+        font-size: 1rem;
+    }
+
+    #the-palm-detail-section-10 .desc p {
+        font-size: 1rem;
+    }
+
+    #the-palm-detail-section-10 .sec4-icon-container {
+        width: 1.25rem;
+    }
+
+    .menu-dropdown-web {
+        width: 35% !important;
+    }
+
+    .side_popup_wrapper {
+        width: 40%;
+    }
+
+    .button-style {
+        height: 44px;
+    }
+
+    /* .altezza-swiper-button-prev {
+    left: 77.5%;
+    top: 26%;
+  } */
+
+    /* .altezza-swiper-pagination {
+    top: 23% !important;
+    left: 84%;
+  }
+
+  .altezza-swiper-button-next {
+    left: 88%;
+    top: 26%;
+  } */
+
+    #the-palm-home-section-4 .section-title-before::before {
+        left: 42%;
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    .hide-tab-mobile {
+        display: none !important;
+    }
+
+    .visible-tab-mobile {
+        display: block !important;
+    }
+
+    /* .the-palm-logo {
+    left: 15%;
+  } */
+
+    .section2-text-container {
+        padding-top: 7vh;
+        gap: 2rem !important;
+    }
+
+    .section-title-before::before {
+        left: 55%;
+    }
+
+    #the-palm-home-section-5 .section-title-before::before {
+        left: 92%;
+        width: 4rem;
+    }
+
+    .sec6-text-container {
+        width: 80%;
+    }
+
+    #the-palm-home-section-6 .section-title-before::before {
+        left: 67%;
+    }
+
+    .sec7-text-container {
+        width: 77%;
+    }
+
+    #the-palm-home-section-8 .section-title-before::before {
+        /* left: 55%;
+    /* width: 4rem; 
+    top: 7rem; */
+        display: none;
+
+    }
+
+    .swiper-pagination.section-swiper-pagination,
+    .swiper-pagination.section-2-swiper-pagination {
+        display: flex;
+        position: relative;
+        justify-content: center;
+        text-align: center;
+        transition: var(--common-transition);
+        -webkit-transform: unset;
+        transform: unset;
+        z-index: 10;
+        bottom: unset;
+        margin-top: 2rem;
+        left: unset;
+        gap: 1rem;
+        transform: unset;
+    }
+
+    .swiper-pagination.section-swiper-pagination .swiper-pagination-bullet,
+    .swiper-pagination.section-2-swiper-pagination .swiper-pagination-bullet {
+        opacity: 0.2;
+        background: #000000;
+    }
+
+    .swiper-pagination.section-swiper-pagination .swiper-pagination-bullet.swiper-pagination-bullet-active,
+    .swiper-pagination.section-2-swiper-pagination .swiper-pagination-bullet.swiper-pagination-bullet-active {
+        opacity: 1;
+    }
+
+    .footer-top-container .list-section {
+        width: 50%;
+    }
+
+    .commonpage_form_section .commonpage_grid {
+        gap: 3rem;
+    }
+
+    .footer-top-container .list-container {
+        gap: 1rem;
+        display: flex;
+        grid-template-columns: unset;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .altezza-sec6-grid-container {
+        padding: 0 5rem;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        left: -3.5rem;
+    }
+
+    .altezza-construction-swiper-button-next,
+    .altezza-construction-swiper-button-prev,
+    .altezza-swiper-button-next,
+    .altezza-swiper-button-prev {
+        width: 1.5rem;
+    }
+
+    .altezza-swiper-container.flex {
+        justify-content: center;
+    }
+
+    /* .altezza-construction-swiper-button-prev,
+  .altezza-construction-swiper-button-next,
+  .altezza-construction-swiper-pagination,
+  .altezza-swiper-button-prev,
+  .altezza-swiper-button-next,
+  .altezza-swiper-pagination {
+    display: none;
+  } */
+
+    .altezza-swiper-pagination,
+    .altezza-construction-swiper-pagination {
+        bottom: unset !important;
+        gap: 0.25rem;
+        width: auto;
+    }
+
+    .section-title-before::before {
+        width: 8rem;
+    }
+
+    /*mobile menu*/
+
+    .navigation-wrapper.navigation-wrapper-active {
+        left: unset;
+        right: 0;
+    }
+
+    .mobile_menu_overlay.nav-btn-active {
+        display: block;
+    }
+
+    .navigation-wrapper {
+        height: 100%;
+        overflow-y: scroll;
+        background-color: var(--white-color);
+        padding: 8rem 1.2rem 3rem 1.2rem;
+        width: 100%;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        left: unset;
+        display: flex;
+        z-index: 9999;
+        flex-direction: column;
+        gap: 5rem;
+        justify-content: space-between;
+        transition: var(--common-transition);
+    }
+
+    .navigation-wrapper-links ul li>div.nav-li-flex {
+        display: flex;
+        gap: var(--mediumgap-size);
+        align-items: center;
+        justify-content: space-between;
+        cursor: pointer;
+    }
+
+    .mobile_acr-div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .mobile_acr-div span {
+        width: 1.4rem;
+        /* transition: all ease-in-out 0.5s; */
+    }
+
+    .header-wrapper {
+        padding: 1.25rem;
+        z-index: 99999;
+    }
+
+    .navigation-wrapper-links ul {
+        display: flex;
+        flex-direction: column;
+        gap: 1.7rem;
+        width: 100%;
+    }
+
+    .mobile_font a {
+        font-size: 1.5rem;
+        font-family: var(--regular-sans-font-family);
+    }
+
+    .footer-mobile {
+        display: block;
+    }
+
+    .main-container {
+        width: 90%;
+        margin: 0 auto;
+        /* padding: 0rem 1.5rem; */
+    }
+
+    /*mobile menu*/
+
+    .main-container-footer {
+        width: 90%;
+    }
+
+    .footer-sec1-text-container {
+        display: none;
+    }
+
+    .footer-hero-img-container {
+        display: none;
+    }
+
+    .content_accordian.active_list {
+        display: block !important;
+    }
+
+    .project-links {
+        margin: 2rem 0 0 0;
+        margin-bottom: 1.5rem !important;
+    }
+
+    .dropdown_project_title h4 {
+        font-size: 1.5rem;
+    }
+
+    .dropdown_project_info p {
+        color: var(--pure-black-color);
+        font-size: 1.05rem;
+    }
+
+    .dropdown_project_list>div:nth-child(1) {
+        width: 15%;
+    }
+
+    .the-palm-logo {
+        position: relative;
+        top: unset;
+        left: unset;
+        transform: unset;
+    }
+
+}
+
+@media only screen and (max-width: 800px) {
+    #home-page-wrapper-the-palm .section2-text-container {
+        left: -4.5rem;
+        width: 100%;
+        padding-top: 4vh;
+    }
+
+    .footer-top-container .list-container {
+        gap: 0rem;
+    }
+
+    .project-filter-block {
+        display: none;
+    }
+
+    /* .section1-box1 {
+    position: absolute;
+    left: 5rem;
+  } */
+
+    .sec5-grid-img-container {
+        height: 40vh;
+    }
+
+    .sec5-grid-img-container img {
+        height: 100%;
+    }
+
+    .sec6-text-container p,
+    .sec8-text-container p {
+        width: 100%;
+    }
+
+    .num-box-container .box h1 {
+        font-size: 4rem;
+    }
+
+    .section4-grid-container .section-content {
+        gap: 0.5rem;
+        flex-direction: column;
+    }
+
+    .BannerSection,
+    .section-1-image-container {
+        height: 90vh;
+    }
+
+    .section2-video-container video {
+        width: 100%;
+        aspect-ratio: 1.5;
+        object-fit: cover;
+    }
+
+    #the-palm-detail-section-2 .altezza-sec2-wrapper .section2-text-container .text-container-2 {
+        width: 86%;
+    }
+
+    .signature-img-container {
+        width: 11rem;
+    }
+
+    .altezza-main-form .form-box {
+        width: 85%;
+    }
+
+    .left-arrow-icon-container {
+        left: 83%;
+        top: 31%;
+    }
+
+    /* .altezza-swiper-button-prev {
+    left: 73.5%;
+    top: 29.5%;
+  }
+
+  .altezza-swiper-button-next {
+    left: 87%;
+    top: 29.5%;
+  }
+
+  .altezza-swiper-pagination {
+    top: 26% !important;
+    left: 82%;
+  } */
+
+    #the-palm-home-section-4 .section-title-before::before {
+        left: 54%;
+    }
+
+    #the-palm-home-section-5 .section-title-before::before {
+        left: 92%;
+        width: 0rem;
+    }
+
+    #the-palm-home-section-6 .section-title-before::before {
+        left: 73%;
+    }
+
+    .altezza-sec5-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.mobile_visible {
+    display: none;
+}
+
+@media only screen and (max-width: 767px) {
+
+    .section-1-image-container img {
+        height: 100%;
+        object-fit: cover;
+        width: 100%;
+    }
+
+    .btn-padding-filter {
+        padding: 0.4rem;
+    }
+
+    .nav-li-flex.active .icon-container img {
+        rotate: 180deg;
+    }
+
+    .altezza-swiper-card-content p {
+        font-size: 1.2rem;
+
+    }
+
+    .section6-swiper-container .section_swiper_2 {
+        position: relative;
+        color: #000;
+        display: block;
+        height: 10px;
+        WIDTH: 10PX;
+        background-color: #000;
+    }
+
+    .section6-swiper-container .section_swiper_2 .swiper-pagination-bullet {
+        width: 8px;
+        height: 8px;
+        display: inline-block;
+        border-radius: 100%;
+        background: #000;
+        opacity: .2;
+    }
+
+    .section6-swiper-container .section_swiper_2 .swiper-pagination-bullet-active {
+        opacity: 1;
+        background: #000;
+    }
+
+    /* ----------- */
+    .section6-swiper-container .section-swiper-1.swiper-pagination {
+        /* position: relative;
+    color: #000;
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+    background-color: #000;
+    border-radius: 100%; */
+    }
+
+    .section6-swiper-container .section-swiper-1.swiper-pagination-bullet {
+        width: 8px;
+        height: 8px;
+        display: inline-block;
+        border-radius: 100%;
+        background: #000;
+        opacity: .2;
+    }
+
+    .section6-swiper-container .section-swiper-1.swiper-pagination-bullet-active {
+        opacity: 1;
+        background: #000;
+    }
+
+    /* ----------- */
+    .footer-mobile .footer-top-container .list-container {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .mobile_none {
+        display: none !important;
+    }
+
+    .mobile_visible {
+        display: block;
+    }
+
+    .mobile_visible img {
+        width: 1.5rem;
+    }
+
+    .mobile_flex {
+        display: flex;
+        gap: 5rem;
+        justify-content: space-between;
+        border-bottom: 1px solid #fff;
+        padding-bottom: 1.5rem;
+    }
+
+    .footer-wrapper p,
+    .footer-wrapper a {
+        line-height: 1.3;
+        font-size: 1.2rem;
+    }
+
+    .active .mobile_visible img {
+        transform: rotate(180deg);
+        transition-duration: .45s;
+    }
+
+    .dropdown_project_list>div:nth-child(1) {
+        width: 30%;
+    }
+
+    .banner-text-half {
+
+        width: 90%;
+    }
+
+    .web_menu_flex li p .web_menu_flex li p a,
+    .web_menu_flex li a {
+        color: var(--pure-black-color);
+    }
+
+    .num-box-container {
+        display: grid;
+        justify-content: space-around;
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 5rem;
+        column-gap: 5rem;
+    }
+
+    .side_popup_wrapper.inqury_active {
+        bottom: 0;
+        right: 0;
+    }
+
+    .side_popup_wrapper {
+        position: fixed;
+        right: 0;
+        bottom: -100%;
+        height: 100%;
+        background-color: #fff;
+        z-index: 999999999;
+        width: 100%;
+        transition: all ease 0.4s;
+        opacity: 0;
+        visibility: hidden;
+        overflow-y: auto;
+    }
+
+    .amenities_popup_palm .all-amenites-list ul {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        margin-top: 1.5rem;
+        gap: 2rem;
+        row-gap: 3rem;
+    }
+
+    .amenities_popup {
+        width: 90%;
+    }
+
+    .the-palm-logo {
+        left: 15%;
+    }
+
+    .project-filter-block {
+        display: none;
+    }
+
+    .mobile_block {
+        display: block;
+    }
+
+    .project-filter-block1 {
+        display: block !important;
+    }
+
+    .project-filter-block .aashray-button.button-style-secondary {
+        width: 100%;
+    }
+
+    .select-division-filtrproject .chevron-filter-icon {
+        right: 0rem;
+    }
+
+    .filter-input-box {
+        font-size: 2rem;
+    }
+
+    .project-filter-block .section-text p,
+    .section-text span,
+    .section-text p span {
+        font-size: 1.25rem !important;
+        margin-bottom: 0.5rem;
+    }
+
+    .project-filter-block .property-data {
+        margin-bottom: 1.5rem;
+    }
+
+    .label-box {
+        padding: 0.75rem 1rem 0.5rem 1rem;
+    }
+
+    .button-style-white {
+        padding: 1.5rem 2rem !important;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        position: absolute;
+        padding: 0 10rem 7.5rem;
+        padding-top: 0;
+        width: 100%;
+        top: 3rem;
+    }
+
+    .section2-text-container {
+        padding-top: 3vh;
+        width: 100%;
+    }
+
+    .num-box-container {
+        flex-direction: column;
+        gap: 2.25rem;
+    }
+
+    #the-palm-home-section-3 {
+        padding: 5rem 0;
+    }
+
+    .num-box-container .box h1 {
+        font-size: 4rem;
+    }
+
+    .num-box-container .box p {
+        font-size: 1.25rem !important;
+    }
+
+    #the-palm-home-section-4 .desc p {
+        font-size: 1.25rem;
+    }
+
+    .section-subtitle h4,
+    .section-subtitle h4 span {
+        font-size: 1.8rem;
+    }
+
+    .project-filter-block1 {
+        display: block;
+    }
+
+    .section-title-before::before {
+        width: 7.5rem;
+        left: 69%;
+    }
+
+    .sec6-text-container {
+        width: 100%;
+        gap: 0.25rem !important;
+    }
+
+    .swiper-controllers {
+        display: none;
+    }
+
+    #the-palm-home-section-5 .section-title-before::before {
+        width: 0rem;
+    }
+
+    #the-palm-home-section-6 .section-title-before::before {
+        left: 74%;
+    }
+
+    .section7-wrapper {
+        display: grid;
+        gap: 2rem;
+    }
+
+    .sec7-text-container,
+    .sec7-img-container {
+        width: 100%;
+    }
+
+    .sec8-text-container {
+        width: 100%;
+        gap: 0.25rem !important;
+    }
+
+    #the-palm-home-section-8 .section-title-before::before {
+        left: 64%;
+    }
+
+    .section9-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #the-palm-footer-section-1>.footer-hero-img-container,
+    .footer-sec1-text-container {
+        display: none;
+    }
+
+    .altezza-section2-mobile {
+        display: block;
+    }
+
+    .footer-mobile .footer-hero-img-container {
+        width: 100%;
+    }
+
+    .footer-mobile .link-font-size p {
+        font-family: var(--light-sans-font-family);
+        color: var(--white-color);
+        /* font-size: 0.75rem !important; */
+    }
+
+    .footer-mobile .download-stores {
+        justify-content: center;
+    }
+
+    .footer-top-container .contact-list ul {
+        display: flex;
+        flex-direction: row !important;
+        gap: 1.25rem;
+    }
+
+    .footer-top-container .logo-section {
+        margin: 5rem;
+        display: flex;
+        flex-direction: column;
+        /* align-items: center; */
+    }
+
+    #the-palm-detail-section-2 .altezza-sec2-wrapper .section2-text-container {
+        width: 100%;
+        position: absolute;
+    }
+
+    #the-palm-detail-section-2 .section2-text-container .text-container-1 {
+        top: 4rem;
+    }
+
+    #the-palm-detail-section-2 .section2-text-container .text-container-2 {
+        bottom: -44rem;
+    }
+
+    #the-palm-detail-section-3 .section3-wrapper {
+        flex-direction: column;
+    }
+
+    #the-palm-detail-section-3 .section-title-large {
+        width: 100%;
+    }
+
+    #the-palm-detail-section-3 .link-font-size {
+        width: 100%;
+    }
+
+    #the-palm-detail-section-3 .sec3-numbers-section {
+        flex-direction: row;
+        gap: 2rem;
+        margin-top: 5rem;
+    }
+
+    #the-palm-detail-section-3 .sec3-numbers-section .num-box h2 span,
+    #the-palm-detail-section-3 .sec3-numbers-section .num-box h2 {
+        font-size: 8rem;
+        /* line-height: 5rem; */
+    }
+
+    .single_img img,
+    .gallery_img_plam img {
+        aspect-ratio: 1;
+    }
+
+    #the-palm-detail-section-3 {
+        padding: 7.5rem 5rem;
+    }
+
+    .altezza-sec5-grid-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .altezza-sec6-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .altezza-sec8-accordion {
+        flex-direction: row;
+    }
+
+    .altezza-sec8-accordion .altezza-accordion-img,
+    .altezza-sec8-accordion .accordion-container {
+        width: 48%;
+    }
+
+    .altezza-main-form {
+        flex-direction: row;
+    }
+
+    .altezza-main-form .form-box {
+        position: relative;
+        top: 0;
+        left: 0;
+        transform: translate(0, 0);
+    }
+
+    .altezza-main-form .form-container {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .altezza-main-form .form-hero-img,
+    .altezza-main-form .form-container {
+        width: 100%;
+        display: flex;
+    }
+
+    .the-palm-logo {
+        left: 17%;
+    }
+
+    /* .section1-box1 {
+    left: 6rem;
+  } */
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        padding: 0 5rem 7.5rem;
+        padding-top: 0;
+        width: 100%;
+        gap: 1rem !important;
+    }
+
+    #the-palm-home-section-2 {
+        display: block;
+    }
+
+    .strude-font h2 {
+        font-size: 3rem !important;
+    }
+
+    .section2-text-container .section-subtitle h4 {
+        font-size: 1.5rem !important;
+    }
+
+    .section2-text-container .section-content p {
+        font-size: 1rem;
+    }
+
+    #the-palm-home-section-4 {
+        padding: 0 5rem;
+    }
+
+    .section-title-before::before {
+        width: 7.5rem;
+        left: 74%;
+    }
+
+    #the-palm-home-section-5 {
+        padding: 7.5rem 5rem;
+    }
+
+    #the-palm-home-section-6 {
+        padding: 7.5rem 5rem;
+    }
+
+    #the-palm-home-section-6 .section-title-before::before {
+        left: 79%;
+    }
+
+    #the-palm-home-section-7 {
+        padding: 7.5rem 5rem;
+    }
+
+    #the-palm-home-section-8 {
+        padding: 7.5rem 5rem;
+    }
+
+    #the-palm-home-section-9 {
+        padding: 7.5rem 5rem;
+    }
+
+    .section9-wrapper {
+        gap: 2rem !important;
+    }
+
+    #footer-wrapper-the-palm {
+        padding: 0 5rem;
+    }
+
+    .footer-icon-grid .icon-container {
+        margin-right: 1rem;
+    }
+
+    #the-palm-detail-section-2 {
+        padding: 7.5rem 5rem;
+    }
+
+    #the-palm-detail-section-2 .section2-text-container .text-container-2 {
+        bottom: -40rem;
+    }
+
+    .section-title-large h1,
+    .section-title-large h1 span,
+    .section-title-large h2,
+    .section-title-large h2 span {
+        line-height: 5rem;
+    }
+
+    #the-palm-detail-section-4 {
+        padding: 7.5rem 5rem;
+    }
+
+    #the-palm-detail-section-5 {
+        padding: 7.5rem 5rem;
+    }
+
+    #the-palm-detail-section-6 {
+        padding: 7.5rem 5rem;
+    }
+
+    #the-palm-detail-section-8 {
+        padding: 7.5rem 5rem;
+    }
+
+    #the-palm-detail-section-9 {
+        padding: 7.5rem 5rem;
+    }
+
+    #the-palm-detail-section-10 {
+        padding: 7.5rem 5rem;
+    }
+
+    .the-palm-logo {
+        left: 32%;
+    }
+
+    .banner-title h1 {
+        font-size: 3rem;
+    }
+
+    #the-palm-detail-section-1 .section1-box1,
+    .section1-box1 {
+        transform: translate(-50%, 50%);
+        width: 90%;
+        bottom: 25%;
+    }
+
+    .walk-thumbnail-image img {
+        aspect-ratio: 1;
+    }
+
+    #the-palm-detail-section-3 .sec3-numbers-section .num-box h2 span,
+    #the-palm-detail-section-3 .sec3-numbers-section .num-box h2 {
+        font-size: 6.5rem;
+        /* line-height: 5rem; */
+    }
+
+    .footer-top-container .list ul li a {
+        font-family: var(--semibold-general-sans-font-family);
+        opacity: 0.7;
+    }
+
+    .font-32 {
+        font-size: 1.75rem !important;
+    }
+
+    #home-page-wrapper-the-palm .section2-container {
+        gap: 0.5rem !important;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        padding: 0 2rem 0rem;
+        top: 1rem;
+        gap: 0.5rem !important;
+    }
+
+    #home-page-wrapper-the-palm .strude-font h2 {
+        font-size: 3rem !important;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container .section-subtitle h4 {
+        font-size: 0.75rem !important;
+    }
+
+    /* #home-page-wrapper-the-palm .section2-text-container .section-content p {
+    font-size: 0.5rem;
+  } */
+
+    .section-title h1,
+    .section-title h1 span,
+    .section-title h2,
+    .section-title h2 span {
+        font-size: 3rem;
+    }
+
+    .section-content p,
+    .section-content p span {
+        font-size: 0.75rem;
+    }
+
+    .section-subtitle h4,
+    .section-subtitle h4 span {
+        font-size: 1.6rem;
+    }
+
+    .the-palm-button {
+        padding: 0.5rem 1.5rem;
+    }
+
+    /* .button-style-primary span,
+  .button-style-primary p {
+    font-size: 0.75rem;
+  } */
+
+    .download-button-filled-ul .the-palm-button.button-style-primary {
+        width: 100%;
+    }
+
+    .num-box-container .box h1 {
+        font-size: 2rem;
+    }
+
+    /* .section2-text-container .section-content p {
+    font-size: 0.75rem;
+  } */
+
+    #the-palm-home-section-3 {
+        padding: 5rem 0;
+    }
+
+    #the-palm-home-section-4 {
+        padding: 5rem 2rem;
+    }
+
+    .section4-grid-container .sec4-grid-img-container {
+        width: 94%;
+    }
+
+    .section-title-before::before {
+        width: 0;
+    }
+
+    #the-palm-home-section-5 {
+        padding: 5rem 2rem;
+    }
+
+    .sec5-grid-img-container {
+        min-height: 10vh;
+    }
+
+    .sec5-card-description .button-style-white {
+        padding: 1rem 2rem !important;
+    }
+
+    .sec5-text-container h3 {
+        font-size: 2rem;
+    }
+
+    .sec5-card-description {
+        gap: 1rem !important;
+        bottom: 1rem;
+        left: 1rem;
+    }
+
+    #the-palm-home-section-6 {
+        padding: 5rem 2rem;
+    }
+
+    #the-palm-home-section-7 {
+        padding: 5rem 2rem;
+    }
+
+    #the-palm-home-section-8 {
+        padding: 5rem 2rem;
+    }
+
+    #the-palm-home-section-9 {
+        padding: 5rem 2rem;
+    }
+
+    .section-paragraph p,
+    .section-paragraph p span {
+        line-height: 2rem;
+    }
+
+    #the-palm-home-section-8 .section-title-before::before {
+        display: none;
+    }
+
+    #footer-wrapper-the-palm {
+        padding: 0 2rem;
+    }
+
+    .footer-top-container .logo-section {
+        margin: auto;
+    }
+
+    .footer-top-container .logo-container {
+        width: 10rem;
+    }
+
+    .footer-top-container .list-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem 4rem;
+    }
+
+    .footer-top-container .list-section {
+        float: left;
+    }
+
+    .footer-top-container .contact-list ul {
+        flex-direction: column !important;
+    }
+
+    .footer-bottom-container .link-font-size {
+        flex-direction: column;
+    }
+
+    .section-padding {
+        padding: 5rem 0 !important;
+    }
+
+    #the-palm-detail-section-2 {
+        padding: 5rem 2rem;
+    }
+
+    /* .section1-box1 {
+    left: 3.5rem;
+  } */
+
+    #the-palm-detail-section-2 .section2-text-container .text-container-1 {
+        left: 2rem;
+        top: 1rem;
+    }
+
+    #altezza-page-wrapper-the-palm .section-title-large h1,
+    .section-title-large h1 span,
+    .section-title-large h2,
+    .section-title-large h2 span {
+        font-size: 3rem;
+    }
+
+    .altezza-sec2-wrapper .button-container {
+        gap: 0.5rem;
+    }
+
+    .signature-img-container {
+        width: 9rem;
+    }
+
+    #the-palm-detail-section-2 .section2-text-container .text-container-2 {
+        bottom: -23rem;
+        left: 2rem;
+    }
+
+    .button-style-white,
+    .button-style-white {
+        padding: 1rem 1.5rem !important;
+    }
+
+    #the-palm-detail-section-3 {
+        padding: 5rem 2rem;
+    }
+
+    .section-title-large h1,
+    .section-title-large h1 span,
+    .section-title-large h2,
+    .section-title-large h2 span {
+        line-height: 3rem;
+    }
+
+    #the-palm-detail-section-3 .sec3-numbers-section {
+        flex-direction: row;
+        margin-top: 2rem;
+        justify-content: space-evenly;
+    }
+
+    #the-palm-detail-section-4 {
+        padding: 5rem 2rem;
+    }
+
+    #the-palm-detail-section-4 .altezza-swiper-container {
+        gap: 1rem;
+    }
+
+    #the-palm-detail-section-5 {
+        padding: 5rem 2rem;
+    }
+
+    .altezza-sec5-grid-container {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 2rem;
+    }
+
+    #the-palm-detail-section-6 {
+        padding: 5rem 2rem;
+    }
+
+    .altezza-sec6-grid-container {
+        padding: 0 4rem;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #the-palm-detail-section-8 {
+        padding: 5rem 2rem;
+    }
+
+    .altezza-sec8-accordion .accordion-container {
+        padding: 2rem 0;
+    }
+
+    #the-palm-detail-section-9 {
+        padding: 5rem 2rem;
+    }
+
+    .altezza-main-form .form-box {
+        width: 21rem;
+    }
+
+    .altezza-main-form .form-container {
+        padding-top: 3rem;
+    }
+
+    #the-palm-detail-section-10 {
+        padding: 5rem 2rem;
+    }
+
+    .section2-video-container video {
+        width: 100%;
+        height: 60vh;
+        object-fit: cover;
+        display: block;
+    }
+
+    .num-box-container .box h1 {
+        font-size: 4rem;
+    }
+
+    .section4-grid-container .sec4-grid-img-container {
+        width: 100%;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container .section-subtitle h4 {
+        font-size: 2.25rem !important;
+    }
+
+    #home-page-wrapper-the-palm .section2-text-container .section-content p {
+        font-size: 1.25rem;
+    }
+
+    .the-palm-button {
+        padding: 1rem 1.5rem;
+    }
+
+    /* #home-page-wrapper-the-palm .section1-box1 {
+    left: 3.25rem;
+  } */
+
+    #home-page-wrapper-the-palm .section2-text-container {
+        padding: 0 1.5rem 0rem;
+        gap: 0.5rem !important;
+        top: unset;
+        left: unset;
+        position: relative;
+        padding-bottom: 4rem;
+    }
+
+    .section2-video-container {
+        width: 100%;
+        margin-top: 45vh;
+    }
+
+    .the-palm-section {
+        padding: 3.5rem 0 !important;
+    }
+
+    .the-palm-section-mobile {
+        padding-bottom: 0 !important;
+    }
+
+    .the-palm-logo {
+        left: 8rem;
+    }
+
+    .header-logo {
+        width: 9.5rem;
+        position: relative;
+        top: unset;
+        left: unset;
+        transform: unset;
+    }
+
+    #the-palm-home-section-1 {
+        padding: 0 !important;
+    }
+
+    .num-box-container .box h1 {
+        font-size: 3rem;
+    }
+
+    #the-palm-home-section-3 {
+        padding: 0 !important;
+    }
+
+    .section-content p,
+    .section-content p span {
+        font-size: 1.3rem;
+    }
+
+    .section4-grid-container .section-content {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    .section4-grid-container .section-content .label {
+        padding: 0;
+    }
+
+    .sec4-grid-text-container {
+        display: grid;
+        gap: 0.75rem;
+    }
+
+    .section-title h1,
+    .section-title h1 span,
+    .section-title h2,
+    .section-title h2 span {
+        font-size: 2.25rem;
+    }
+
+    .sec3-text-section {
+        top: unset;
+        position: relative;
+        flex-basis: 35%;
+    }
+
+    .altezza-sec6-grid-container>div {
+        flex-basis: calc(100%);
+    }
+
+    .link-font-size p,
+    .contact-list p {
+        font-size: 1.125rem;
+    }
+
+    .badge,
+    .label {
+        text-align: left;
+    }
+
+    .footer-mobile .footer-top-container .list-container {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .altezza-sec6-grid-container {
+        padding: 0;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section2-video-container {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    #the-palm-home-section-4 .section4-grid-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .sec5-grid-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .footer-mobile .footer-hero-img-container {
+        display: block !important;
+    }
+
+    .hide-tab {
+        display: none !important;
+    }
+
+    #footer-wrapper-the-palm {
+        padding: 0;
+    }
+
+    .footer-mobile .footer-top-container .list-container {
+        width: 100%;
+    }
+
+    .footer-mobile .footer-top-container .list-section {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #the-palm-detail-section-10 .section4-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-mobile .logo-container {
+        margin-right: 9rem;
+    }
+
+    .footer-mobile .footer-top-container .logo-section {
+        margin: auto;
+        margin-bottom: 3rem;
+    }
+
+    #the-palm-detail-section-1 {
+        padding: 0 !important;
+    }
+
+    .altezza-section2-mobile .section2-text-container {
+        position: relative;
+        width: 100%;
+        padding-top: 0vh;
+    }
+
+    .altezza-section2-mobile .section2-image-container {
+        width: 100% !important;
+    }
+
+    .altezza-section2-mobile .section2-text-container {
+        width: 100% !important;
+    }
+
+    .altezza-section2-mobile .signature-img-container {
+        margin-left: auto;
+    }
+
+    .altezza-section2-mobile .section2-text-container .text-container-2 {
+        width: 100% !important;
+    }
+
+    .altezza-section2-mobile .section2-text-container .section-content p {
+        color: var(--white-color) !important;
+    }
+
+    .altezza-section2-mobile .section2-text-container .text-container-2 {
+        gap: 1rem !important;
+    }
+
+    .altezza-section2-mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .home-sec2-mobile {
+        position: relative;
+    }
+
+    .home-sec2-mobile>.section2-text-container {
+        position: relative !important;
+        top: 0 !important;
+    }
+
+    .home-sec2-mobile>.section2-video-container {
+        width: 100%;
+        margin-top: 3rem;
+    }
+
+    .swiper-pagination {
+        bottom: 4rem;
+    }
+
+    .section2-video-container video {
+        height: 32vh !important;
+    }
+
+    .home-sec2-mobile {
+        display: block;
+    }
+
+    .sec5-grid-img-container {
+        height: auto;
+        width: 100%;
+    }
+
+    .sec5-grid-img-container img {
+        aspect-ratio: 16/16;
+        height: auto;
+        width: 100%;
+    }
+
+    .altezza-sec5-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .altezza-main-form .form-box {
+        width: 70%;
+    }
+
+    .altezza-section2-mobile .text-container-2 {
+        margin-top: 0rem;
+    }
+
+    .section2-text-container .section-content p {
+        font-size: 1.3rem;
+    }
+
+    #the-palm-detail-section-4 .gallery-description {
+        width: 100%;
+    }
+
+    .amenities-grid-box .amenity-header h4 {
+        font-family: var(--regular-font-family);
+        font-size: 1.35rem;
+        color: var(--pure-black-color);
+        text-align: center;
+    }
+
+    .altezza-sec8-accordion .accordion-container .accordion-description ul li {
+        font-family: var(--regular-sans-font-family);
+        font-size: 1.3rem;
+        color: var(--pure-black-color);
+        list-style: none;
+        position: relative;
+    }
+
+    .altezza-sec8-accordion .accordion-container .accordion-description ul>li,
+    .altezza-sec8-accordion .accordion-container .accordion-description ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .md-lable {
+        font-size: 1.2rem;
+    }
+
+    .amenity-icon-container {
+        width: 3rem;
+        margin: 0 auto;
+    }
+
+    #the-palm-detail-section-2 .button-container {
+        flex-direction: row;
+        gap: 1rem;
+    }
+
+    #the-palm-projects-section-1 .section4-grid-container {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 2rem 1rem;
+    }
+
+    .header-wrapper {
+        padding: 2rem 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    #the-palm-projects-section-1 {
+        margin-top: 8%;
+    }
+
+    .button-style {
+        height: 44px;
+    }
+
+    .commonpage_banner img {
+        object-fit: cover;
+        height: 100%;
+    }
+
+    .thankyou-title h1 {
+        font-size: 4rem;
+    }
+
+    .thankyou_wrapper .view-more {
+        font-size: 1.25rem;
+    }
+
+    .projectDetailFlex {
+        gap: 1.5rem;
+        flex-direction: column;
+    }
+
+    .section8-swiper-container .swiper-slide:hover .sec6-swiper-img-container img,
+    .section6-swiper-container .swiper-slide:hover .sec6-swiper-img-container img,
+    .section8-swiper-container .sec6-swiper-img-container img,
+    .section6-swiper-container .sec6-swiper-img-container img {
+        transform: scale(1);
+        transition: var(--common-transition);
+    }
+
+    .desc .sec4-icon-container {
+        width: 20px;
+        flex-basis: 20px;
+    }
+
+    .desc p {
+        flex-basis: calc(100% - 25px);
+        line-height: 1;
+    }
+
+    #the-palm-home-section-4 {
+        margin-top: 3.5rem;
+    }
+
+}
+
+@media only screen and (max-width: 600px) {
+    .altezza-sec5-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .altezza-section2-mobile button {
+        width: 100%;
+    }
+
+    #the-palm-detail-section-2 .button-container {
+        flex-direction: column !important;
+        gap: 1rem;
+    }
+
+    .altezza-main-form .form-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding-top: 3rem;
+    }
+
+    #the-palm-detail-section-3 .sec3-numbers-section {
+        flex-direction: column;
+        margin-top: 2rem;
+    }
+
+    .altezza-sec8-accordion {
+        flex-direction: column;
+    }
+
+    .altezza-sec8-accordion .altezza-accordion-img,
+    .altezza-sec8-accordion .accordion-container {
+        width: 100%;
+    }
+
+    .altezza-main-form .form-box {
+        width: 100%;
+    }
+
+    .altezza-main-form {
+        flex-direction: column;
+    }
+
+    #the-palm-detail-section-10 .section4-grid-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+@media only screen and (max-width: 425px) {
+    .label-box {
+        padding: 0.25rem 0.25rem 0rem 0.25rem;
+    }
+
+    .section2-video-container {
+        width: 100%;
+        /* margin-top: 43vh; */
+        margin-top: 0;
+    }
+
+    .sec5-grid-img-container img {
+        height: -webkit-fill-available;
+    }
+
+    .section4-grid-container .section-content {
+        flex-direction: column;
+        gap: 0.25rem !important;
+    }
+
+    .swiper-pagination {
+        bottom: 1rem;
+    }
+
+    .altezza-sec5-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /*  .sec6-swiper-img-container {
+    height: 34vh;
+  }*/
+
+    .sec6-swiper-img-container img {
+        aspect-ratio: 16 / 13;
+    }
+
+    .sec6-swiper-img-container img {
+        height: inherit;
+    }
+}
+
+@media only screen and (max-width: 320px) {
+    .sec5-grid-img-container {
+        height: 40vh;
+    }
+}
